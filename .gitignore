@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+constraints*.txt
+mlruns/
+mlflow.db
+logs/mlflow.log
+logs/airflow.log
+logs/scheduler.log
+logs/webserver.log
+logs/triggerer.log
+logs/app.log
+.env
+mlartifacts/
+logs.log
